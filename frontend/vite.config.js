@@ -7,7 +7,7 @@ export default defineConfig({
     port: 5173,
     proxy: {
       '/api': {
-        target: 'http://localhost:5000',
+        target: 'https://happy-little-leaders122.onrender.com',
         changeOrigin: true,
       },
     },

@@ -1,4 +1,4 @@
-const BASE = import.meta.env.VITE_API_URL || '/api';
+const BASE = import.meta.env.VITE_API_URL || 'https://happy-little-leaders122.onrender.com/api';
 
 function getToken() {
   return localStorage.getItem('hll_token');
